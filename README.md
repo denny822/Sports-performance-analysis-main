@@ -1,2 +1,3 @@
-# Sports-performance-analysis
-A data analysis project exploring sports performance metrics using Python, Pandas, and visualization libraries. This notebook investigates player statistics, performance trends, and insights across different sports disciplines.
+# Sports Performance Analysis Description:
+
+Developed a Sports Performance Analysis project using Python to analyze athlete and team performance data. Used data analysis libraries such as Pandas, NumPy, Matplotlib, and Seaborn to clean, process, and visualize performance metrics. Performed data exploration, statistical analysis, and visualization to identify trends, player strengths, weaknesses, and performance patterns. The project helps in making data-driven decisions for improving sports performance and strategy planning.
